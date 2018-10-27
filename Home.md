@@ -1,10 +1,8 @@
 Welcome to the open-source-software wiki!
-# Python3 program to find simple interest 
+# Python program to find simple interest 
 # for given principal amount, time and 
 # rate of interest. 
 
-# We can change values here for 
-# different inputs 
 P = 1
 # Calculates simpl 
 e interest 
